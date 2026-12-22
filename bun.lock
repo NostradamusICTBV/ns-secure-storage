@@ -5,7 +5,7 @@
     "": {
       "name": "@nostradamus/ns-secure-storage",
       "devDependencies": {
-        "@jeroenzwart/istanbun": "^1.0.3",
+        "@jeroenzwart/istanbun": "^1.3.0",
         "@nativescript/core": "^9.1.0",
         "@nativescript/types": "~9.1.0",
         "@nativescript/types-ios": "~9.1.0",
@@ -28,7 +28,7 @@
 
     "@csstools/css-tokenizer": ["@csstools/css-tokenizer@3.0.4", "", {}, "sha512-Vd/9EVDiu6PPJt9yAh6roZP6El1xHrdvIVGjyBsHR0RYwNHgL7FJPyIIW4fANJNG6FtyZfvlRPpFI4ZM/lubvw=="],
 
-    "@jeroenzwart/istanbun": ["@jeroenzwart/istanbun@1.0.3", "", { "dependencies": { "istanbul-lib-coverage": "^3.2.2", "istanbul-lib-report": "^3.0.1", "istanbul-reports": "^3.2.0" }, "bin": { "istanbun": "dist/bin/istanbun.js" } }, "sha512-df054fn91+EV6eQ9CJUhjxAf6DJHA5oyjZPwd69aMGuTIXAahL7l9l/MicfMUOUGOpHPGLan/+xhGKwz6NwFGg=="],
+    "@jeroenzwart/istanbun": ["@jeroenzwart/istanbun@1.3.0", "", { "dependencies": { "istanbul-lib-coverage": "^3.2.2", "istanbul-lib-report": "^3.0.1", "istanbul-reports": "^3.2.0" }, "bin": { "istanbun": "dist/bin/istanbun.js" } }, "sha512-BIl75wPD6Fqdu4cN1hUBe6iWd9TXI2Fh0v4IdRJ+KpYOeOvsJg318s5cLTuVaYOzEgb0U7+dsgKKN19xQt+NpA=="],
 
     "@nativescript/core": ["@nativescript/core@9.1.3", "", { "dependencies": { "@csstools/css-calc": "~2.1.4", "@csstools/css-color-parser": "^3.0.10", "@csstools/css-parser-algorithms": "^3.0.5", "@csstools/css-tokenizer": "^3.0.4", "@nativescript/hook": "~3.0.4", "acorn": "^8.15.0", "css-tree": "^3.1.0", "css-what": "^7.0.0", "emoji-regex": "^10.2.1", "semver": "^7.0.0", "source-map": "0.7.6", "source-map-js": "^1.2.1", "tslib": "^2.0.0" } }, "sha512-Vh6j6z8m0d+NXVzy3ibHxHf+khQ+1Oa+Uil2hBqZKrD3Z+uvULbt9O7WmTiBwoWiJwRe4C8byrCbkHzkrQzk1w=="],
 
